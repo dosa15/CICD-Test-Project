@@ -10,6 +10,8 @@ pipelines:
     - parallel:
       - step:
           name: 'Build and Test'
+          services:
+            - docker
           caches:
             - node
           script:
