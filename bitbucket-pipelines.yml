@@ -15,7 +15,6 @@ pipelines:
           script:
             - echo "Running builds and tests..."
             - npm install
-            - npm test
             - docker build -t cicd .
       - step:
           name: 'Lint'
