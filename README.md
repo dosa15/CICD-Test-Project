@@ -71,11 +71,6 @@ docker run --env-file .env -p 3000:3000 cicd
 - Add the provided `bitbucket-pipelines.yml` file.
 - Set AWS credentials and Lambda ARN in repository variables.
 
-### GitLab CI/CD (Optional)
-
-- Add a `.gitlab-ci.yml` file in the root as shown in project docs.
-- Define CI variables in GitLab Settings > CI/CD > Variables.
-
 ---
 
 ## Security
